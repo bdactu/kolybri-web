@@ -11,6 +11,7 @@
     "clean:native": "rm -rf android ios .expo",
     "prebuild:clean": "npm run clean:build && npx expo prebuild --clean",
     "build:local:android": "npm run clean:native && eas build --platform android --local"
+    "build:web": "expo export --platform web"
   },
   "dependencies": {
     "@expo/fingerprint": "~0.22.0",
